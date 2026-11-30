@@ -734,7 +734,7 @@ export const DailyPlannerPage: React.FC = () => {
                         <div className="text-caption font-bold text-amber-950">
                           Morning Standup Sweep
                         </div>
-                        <div className="text-caption text-amber-800 truncate">
+                        <div className="text-caption text-amber-800">
                           {standupSweepData.count} unfinished task(s) from {standupSweepData.sourceDate}
                         </div>
                       </div>

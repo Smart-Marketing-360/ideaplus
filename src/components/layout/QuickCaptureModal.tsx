@@ -87,6 +87,9 @@ export const QuickCaptureModal: React.FC<QuickCaptureModalProps> = ({ isOpen, on
   return (
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-diary-navy/40 backdrop-blur-xs animate-in fade-in duration-150">
       <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="quick-capture-title"
         className="w-full max-w-lg bg-white rounded-t-2xl sm:rounded-xl shadow-2xl border border-diary-navy/20 overflow-hidden animate-in slide-in-from-bottom sm:zoom-in-95 duration-150 max-h-[90dvh] overflow-y-auto"
         style={{
           paddingBottom: 'max(1rem, env(safe-area-inset-bottom, 0px))'
@@ -96,7 +99,7 @@ export const QuickCaptureModal: React.FC<QuickCaptureModalProps> = ({ isOpen, on
         {/* Header - Editorial & Crisp */}
         <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 sm:py-4 border-b border-slate-200 bg-white">
           <div>
-            <h2 className="font-heading text-card-title text-diary-navy font-semibold tracking-tight">
+            <h2 id="quick-capture-title" className="font-heading text-card-title text-diary-navy font-semibold tracking-tight">
               Quick Task Entry
             </h2>
             <p className="text-caption text-slate-500 mt-0.5">

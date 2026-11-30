@@ -146,11 +146,11 @@ export const ManagementSystemsPage: React.FC = () => {
                 >
                   <Icon className="w-4 h-4" />
                 </div>
-                <div className="truncate">
-                  <div className="font-heading font-semibold text-card-title text-diary-navy truncate">
+                <div className="min-w-0 flex-1">
+                  <div className="font-heading font-semibold text-caption sm:text-body-medium md:text-card-title text-diary-navy truncate">
                     {tab.title}
                   </div>
-                  <div className="text-caption text-diary-navy/60 truncate">
+                  <div className="text-caption text-diary-navy/60 truncate hidden sm:block">
                     Challenge → Reason → Solution
                   </div>
                 </div>
